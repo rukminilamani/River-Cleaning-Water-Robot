@@ -40,7 +40,7 @@ static const uint32_t WIFI_CONNECT_TIMEOUT_MS = 15000;
 // USE_HOTSPOT_STA = 0 : access point only (most reliable for the demo; no hotspot needed).
 #define USE_HOTSPOT_STA     0   // 0 = robot Wi-Fi only (STABLE: fixed channel, camera never loses it). 1 makes the AP hop channels and rescan, which drops the camera
 static const char*   AP_SSID     = "RiverBot";
-static const char*   AP_PASSWORD = "riverbot123";      // must be 8+ characters
+static const char*   AP_PASSWORD = "xxxxxxx";      // must be 8+ characters
 static const uint8_t AP_CHANNEL  = 6;                  // used when not joined to the hotspot; while joined, the AP follows the hotspot channel
 
 #define ENABLE_MDNS         1
