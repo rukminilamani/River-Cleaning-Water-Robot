@@ -26,7 +26,7 @@
 #define JOIN_ROBOT_AP 1
 
 static const char* ROBOT_SSID = "RiverBot";
-static const char* ROBOT_PASS = "riverbot123";
+static const char* ROBOT_PASS = "xxxxxxxxx";
 // .100 on purpose: the robot hands out 192.168.4.2, .3, .4 ... to phones, so a fixed .2 clashes with the first phone that joins.
 static const IPAddress CAM_IP(192, 168, 4, 100);    // type THIS address in the dashboard
 static const IPAddress GATEWAY(192, 168, 4, 1);     // the robot
